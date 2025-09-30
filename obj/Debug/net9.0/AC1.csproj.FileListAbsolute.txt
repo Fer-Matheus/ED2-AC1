@@ -12,3 +12,4 @@ C:\workspace\graduation\ED2\AC1\obj\Debug\net9.0\refint\AC1.dll
 C:\workspace\graduation\ED2\AC1\obj\Debug\net9.0\AC1.pdb
 C:\workspace\graduation\ED2\AC1\obj\Debug\net9.0\AC1.genruntimeconfig.cache
 C:\workspace\graduation\ED2\AC1\obj\Debug\net9.0\ref\AC1.dll
+C:\workspace\graduation\ED2\AC1\obj\Debug\net9.0\AC1.sourcelink.json
